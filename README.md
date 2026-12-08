@@ -36,6 +36,6 @@
 
 <div align="center">
   <a href="https://github.com/nixr0m/Hume-Android">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nixr0m&repo=Hume-Android&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Hume-Android" />
+    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=nixr0m&repo=Hume-Android&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Hume-Android" />
   </a>
 </div>

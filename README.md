@@ -32,10 +32,9 @@
 
 ---
 
-### `$ ls -la ./featured-project`
+### `$ ls -la ./featured-projects`
 
-<div align="center">
-  <a href="https://github.com/nixr0m/Hume-Android">
-    <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=nixr0m&repo=Hume-Android&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Hume-Android" />
-  </a>
-</div>
+| Project | Description | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| **[Hume-Android](https://github.com/nixr0m/Hume-Android)** | Open-source habit, study & mission planner with Material You | `Kotlin` `Android` | ![Stars](https://img.shields.io/github/stars/nixr0m/Hume-Android?style=flat-square&color=7F52FF) |
+| **Terminal Notes** *(WIP)* | Minimalist keyboard-driven note app (`mkdir`, `ls`, `touch`) | `Kotlin` `Web` | `In Development` |

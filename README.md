@@ -1,13 +1,4 @@
 <div align="center">
-
-```text
-          _         ___           
-   ____  (_)  _  __/ _ \   ____ ___ 
-  / __ \/ / | |/_/ / / /  / __ `__ \
- / / / / / _>  </ /_/ /  / / / / / /
-/_/ /_/_/ /_/|_|\____/  /_/ /_/ /_/
-
-<div align="center">
   <h1>nixr0m // Yusif Alakbarzade</h1>
   <p><b>Computer Engineering @ BMU • Linux Enthusiast • Mobile & AI Developer</b></p>
 
@@ -36,13 +27,4 @@
 ![Arch Linux](https://img.shields.io/badge/CachyOS-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
----
-
-### `$ neofetch --stats`
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=nixr0m&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nixr0m&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</div>
+![VS Code]([https://img.shields.io/badge/VS_Code-007ACC](https://img.shields.io/badge/VS_Code-007ACC)?

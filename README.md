@@ -28,3 +28,14 @@
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+
+
+---
+
+### `$ ls -la ./featured-project`
+
+<div align="center">
+  <a href="https://github.com/nixr0m/Hume-Android">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nixr0m&repo=Hume-Android&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Hume-Android" />
+  </a>
+</div>

@@ -38,3 +38,9 @@
 | :--- | :--- | :--- | :--- |
 | **[Hume-Android](https://github.com/nixr0m/Hume-Android)** | Open-source habit, study & mission planner with Material You | `Kotlin` `Android` | ![Stars](https://img.shields.io/github/stars/nixr0m/Hume-Android?style=flat-square&color=7F52FF) |
 | **Terminal Notes** *(WIP)* | Minimalist keyboard-driven note app (`mkdir`, `ls`, `touch`) | `Kotlin` `Web` | `In Development` |
+
+
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=nixr0m&label=%24%20cat%20/var/log/views&color=7F52FF&style=flat-square" alt="Profile views" />
+</div>

@@ -3,7 +3,7 @@
   <p><b>Computer Engineering @ BMU • Linux Enthusiast • Mobile & AI Developer</b></p>
 
   <a href="https://github.com/nixr0m"><img src="https://img.shields.io/badge/GitHub-nixr0m-181717?style=flat-square&logo=github" /></a>
-  <a href="https://www.linkedin.com/in/yusif-alakbarzade-b86015428"><img src="https://img.shields.io/badge/LinkedIn-Yusif_Alakbarzade-0A66C2?style=flat-square&logo=linkedin" /></a>
+  <a href="https://www.linkedin.com/in/yusifalakbarzade/"><img src="https://img.shields.io/badge/LinkedIn-Yusif_Alakbarzade-0A66C2?style=flat-square&logo=linkedin" /></a>
   <a href="https://www.instagram.com/yusf.docx"><img src="https://img.shields.io/badge/Instagram-yusf.docx-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
 </div>
 

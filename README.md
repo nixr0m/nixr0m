@@ -37,7 +37,7 @@
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
 | **[Hume-Android](https://github.com/nixr0m/Hume-Android)** | Open-source habit, study & mission planner with Material You | `Kotlin` `Android` | ![Stars](https://img.shields.io/github/stars/nixr0m/Hume-Android?style=flat-square&color=7F52FF) |
-| **Terminal Notes** *(WIP)* | Minimalist keyboard-driven note app (`mkdir`, `ls`, `touch`) | `Kotlin` `Web` | `In Development` |
+
 
 
 
